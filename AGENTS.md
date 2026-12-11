@@ -68,6 +68,9 @@ user's files can be converted, a migration. Prefer additions. Version
 numbers follow `docs/updating.md#versions` (major breaks a promise, minor adds,
 patch fixes). Cut releases on `develop` and push `develop:main`; checking out
 another branch in a live checkout hot-reloads its files into the session.
+After a checkout or any change that touches the live Hyprland config, run
+`hyprctl reload`, confirm `hyprctl configerrors` is empty and `hyprctl binds`
+looks complete, and run `hk-shell restart` if shell files moved.
 
 ## Architecture
 

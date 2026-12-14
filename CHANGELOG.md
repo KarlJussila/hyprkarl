@@ -4,7 +4,7 @@ Notable changes to Hyprkarl. Releases are annotated git tags on `main`;
 entries here are written by hand when a release is cut. From v1.0.0, a
 breaking change bumps the major version and is called out explicitly.
 
-## Unreleased
+## v2.0.1 (2026-12-13)
 
 - `hk-pkg-upgrade` asks to reboot only when a package actually changed. Before,
   it offered a reboot even when pacman refused the whole upgrade, such as
